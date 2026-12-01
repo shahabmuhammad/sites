@@ -1,0 +1,190 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rasa Coastal Vibes · Goan food and live music, Bur Dubai</title><meta name="description" content="Fish curry rice, pork specialties and a weekday patrao thali at the Fortune Atrium Hotel in Bur Dubai. Open until 3 AM.">
+<meta property="og:title" content="Rasa Coastal Vibes · Goan food and live music, Bur Dubai"><meta property="og:description" content="Fish curry rice, pork specialties and a weekday patrao thali at the Fortune Atrium Hotel in Bur Dubai. Open until 3 AM."><meta property="og:image" content="rasa-hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--pad:clamp(20px,4vw,48px);--fd:'Familjen Grotesk','Helvetica Neue',Arial,sans-serif;--fb:Figtree,'Helvetica Neue',Arial,sans-serif;--fs-d:clamp(2.6rem,5vw + 1rem,4.6rem);
+--paper:#F6F0E6;--ink:#10262A;--muted:#56676A;--line:#E2D7C6;--accent:#D9502A;--accent-ink:#ffffff;--deep:#10393C;
+--on:#f6f4ef;--on-muted:rgba(246,244,239,.76);--glass:rgba(16,18,22,.62);--glass-line:rgba(255,255,255,.12);--glass-light:rgba(255,255,255,.16);
+--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{font-family:var(--fb);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.hero :focus-visible{outline-color:#fff}
+.wrap{padding:0 var(--pad);max-width:1320px;margin:0 auto}
+h1,h2,h3{font-family:var(--fd);font-weight:400;letter-spacing:-.02em;line-height:1.04}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:0 var(--pad) var(--pad);color:var(--on);overflow:hidden;isolation:isolate}
+.hero__media{position:absolute;inset:0;z-index:-1;background:#111}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:55% 50%}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,12,.72) 0%,rgba(8,10,12,.32) 50%,rgba(8,10,12,.05) 100%),linear-gradient(180deg,rgba(8,10,12,.5) 0%,transparent 24%),linear-gradient(0deg,rgba(8,10,12,.55) 0%,transparent 40%)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:calc(20px + env(safe-area-inset-top,0px)) 0 20px;position:relative;z-index:5}
+.brand{font-family:var(--fd);font-size:1.3rem;letter-spacing:-.01em}
+.menu{display:flex;gap:28px;list-style:none;padding:0;font-size:.8125rem;font-weight:500}
+.menu>li{position:relative}
+.menu button,.menu>li>a{background:none;border:0;color:var(--on-muted);font:inherit;cursor:pointer;display:flex;align-items:center;gap:5px;padding:6px 0;transition:color .2s}
+.menu button:hover,.menu button[aria-expanded="true"],.menu>li>a:hover{color:var(--on)}
+.chev{width:8px;height:8px;transition:transform .3s var(--ease)}
+[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.pill{background:#fff;color:#111;font-size:.8125rem;font-weight:500;padding:9px 16px;border-radius:999px}
+.panel{position:absolute;top:calc(100% + 10px);left:50%;translate:-50% 0;background:var(--glass);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid var(--glass-line);border-radius:12px;padding:8px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .22s,transform .35s var(--ease),visibility 0s .22s}
+.panel.open{opacity:1;visibility:visible;transform:none;transition:opacity .22s,transform .35s var(--ease)}
+.panel a{display:block;padding:10px 12px;border-radius:8px;transition:background .2s}
+.panel a:hover,.panel a:focus-visible{background:rgba(255,255,255,.08)}
+.panel strong{display:block;font-weight:500;font-size:.8125rem;color:var(--on)}
+.panel small{display:block;font-size:.72rem;line-height:1.35;color:var(--on-muted);margin-top:2px}
+.panel--preview{display:grid;grid-template-columns:210px 260px;gap:8px;width:max-content}
+.preview{position:relative;border-radius:8px;overflow:hidden;min-height:210px}
+.preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .45s,transform .9s var(--ease)}
+.preview img.on{opacity:1;transform:none}
+.panel--list{min-width:190px}
+.burger{display:none;background:none;border:0;color:var(--on);font:inherit;font-size:.8125rem;font-weight:500;padding:9px 0;cursor:pointer}
+.hero__copy{align-self:start;padding-top:clamp(40px,11vh,120px)}
+.hero h1{font-size:var(--fs-d);max-width:13ch}
+.line{display:block;overflow:hidden;padding-bottom:.07em}
+.line>span{display:block}
+.hero__foot{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.lede{font-size:.95rem;line-height:1.5;max-width:38ch;margin-bottom:20px;color:var(--on)}
+.hint{font-size:.72rem;color:var(--on-muted)}
+
+/* arrow-shift */
+.btn-arrow{position:relative;display:inline-flex;align-items:center;gap:.6em;overflow:hidden;padding:.85em 1.25em;border-radius:999px;font-size:.8125rem;font-weight:500;background:var(--glass-light);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--glass-line);color:var(--on);transition:background .3s;cursor:pointer;font-family:inherit}
+.btn-arrow:hover,.btn-arrow:focus-visible{background:rgba(255,255,255,.26)}
+.btn-ink{background:var(--ink);color:var(--paper);border:0;backdrop-filter:none}
+.btn-ink:hover,.btn-ink:focus-visible{background:var(--accent);color:var(--accent-ink)}
+.ai{width:1em;height:1em;flex:none}
+.btn-arrow__label,.ai--out{transition:transform .5s var(--ease),opacity .3s}
+.ai--in{position:absolute;left:1.25em;transform:translateX(-220%);opacity:0;transition:transform .5s var(--ease),opacity .3s}
+.btn-arrow:hover .btn-arrow__label,.btn-arrow:focus-visible .btn-arrow__label{transform:translateX(1.6em)}
+.btn-arrow:hover .ai--out,.btn-arrow:focus-visible .ai--out{transform:translateX(260%);opacity:0}
+.btn-arrow:hover .ai--in,.btn-arrow:focus-visible .ai--in{transform:none;opacity:1}
+
+/* reveal */
+.js .hero__media{animation:reveal 1.7s var(--ease) .15s both}
+.js .hero__media img{animation:settle 2.2s var(--ease) .15s both}
+@keyframes reveal{0%{clip-path:inset(32% 49.5% 32% 49.5%)}25%{clip-path:inset(30% 46% 30% 46%)}55%{clip-path:inset(20% 30% 20% 30%)}100%{clip-path:inset(0 0 0 0)}}
+@keyframes settle{from{transform:scale(1.18)}to{transform:none}}
+.js .line>span{animation:rise 1s var(--ease) both;animation-delay:calc(1.35s + var(--i) * 80ms)}
+@keyframes rise{from{transform:translateY(110%)}to{transform:none}}
+.js .fade-late{animation:fade .8s ease both;animation-delay:1.7s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* sections */
+section{padding:clamp(64px,9vw,120px) 0}
+.label{font-size:.8125rem;font-weight:500;color:var(--muted);margin-bottom:16px}
+.statement{font-family:var(--fd);font-size:clamp(1.6rem,2.4vw + .6rem,2.6rem);line-height:1.18;letter-spacing:-.015em;max-width:26ch}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,32px);margin-top:48px}
+.dish img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.dish h3{font-size:1.4rem;margin-top:16px}
+.dish p{color:var(--muted);font-size:.95rem;margin-top:6px;max-width:32ch}
+.band{background:var(--deep);color:var(--on)}
+.band .label{color:var(--on-muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.split h2{font-size:clamp(2rem,3vw + .6rem,3.2rem);max-width:14ch}
+.split p{color:inherit;opacity:.8;margin-top:20px;max-width:42ch}
+.steps{list-style:none;padding:0;margin:32px 0;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:12px;counter-increment:s}
+.steps li::before{content:counter(s,decimal-leading-zero);font-size:.8125rem;opacity:.6;padding-top:3px}
+.steps b{display:block;font-weight:500}
+.steps span{opacity:.75;font-size:.95rem}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px;max-width:520px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:.8125rem;font-weight:500}
+.form input,.form select{font:inherit;font-size:.95rem;padding:12px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:inherit}
+.form select option{color:#111}
+.form .full{grid-column:1/-1}
+.form .msg{grid-column:1/-1;font-size:.8125rem;min-height:1.2em;opacity:.85}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.menu-head h2{font-size:clamp(2rem,3vw + .6rem,3.2rem)}
+.mcols{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(32px,6vw,96px);margin-top:40px}
+.mgroup h3{font-family:var(--fb);font-size:.8125rem;font-weight:500;letter-spacing:0;color:var(--muted);margin:36px 0 4px}
+.mitem{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.mitem h4{font-family:var(--fd);font-weight:400;font-size:1.25rem;letter-spacing:-.01em}
+.mitem p{color:var(--muted);font-size:.9rem;margin-top:2px;max-width:40ch}
+.mitem em{font-style:normal;font-size:.72rem;color:var(--muted);white-space:nowrap;padding-top:6px}
+.note{color:var(--muted);font-size:.8125rem;margin-top:28px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);margin-top:40px}
+.quotes blockquote{font-family:var(--fd);font-size:1.35rem;line-height:1.3;letter-spacing:-.01em}
+.quotes cite{display:block;font-style:normal;font-family:var(--fb);font-size:.8125rem;color:var(--muted);margin-top:12px}
+.visit{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;margin-top:40px}
+.visit h3{font-family:var(--fb);font-size:.8125rem;font-weight:500;color:var(--muted);letter-spacing:0;margin-bottom:10px}
+.visit p{font-size:1.05rem;line-height:1.6}
+.visit a{border-bottom:1px solid var(--line)}
+.visit a:hover{border-color:currentColor}
+footer{border-top:1px solid var(--line);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:.8125rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mobile-cta{display:none}
+
+@media (prefers-reduced-motion:reduce){.js .hero__media,.js .hero__media img,.js .line>span,.js .fade-late{animation:none}*,*::before,*::after{transition-duration:.01ms!important}html{scroll-behavior:auto}}
+@media (max-width:860px){
+ .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--glass-line);border-radius:12px;padding:8px 14px}
+ .menu.open{display:flex}
+ .menu .panel{position:static;translate:none;opacity:1;visibility:visible;transform:none;background:none;border:0;backdrop-filter:none;padding:0 0 6px;display:none}
+ .menu .panel.open{display:block}
+ .panel--preview .preview{display:none}
+ .menu button,.menu>li>a{padding:12px 0;font-size:.95rem}
+ .burger{display:block}
+ .nav .pill{display:none}
+ .hero__foot{flex-direction:column;align-items:flex-start}
+ .hint{display:none}
+ .hero__foot .btn-arrow{display:none}
+ .hero{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ .lede{margin-bottom:0}
+ .grid-3,.quotes,.visit,.mcols,.split{grid-template-columns:1fr}
+ .split img{aspect-ratio:4/3}
+ .dish img{aspect-ratio:4/3}
+ .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20;justify-content:center}
+ .mobile-cta .btn-arrow{width:100%;justify-content:center;background:var(--ink);color:var(--paper);border:0;padding:1em}
+ footer{padding-bottom:90px}
+}
+</style></head><body><script>document.documentElement.classList.add('js')</script>
+<header class="hero" id="top"><div class="hero__media" aria-hidden="true"><img src="rasa-hero.jpg" alt="" fetchpriority="high"></div>
+<nav class="nav fade-late" aria-label="Main">
+<a class="brand" href="#top">Rasa</a>
+<ul class="menu" id="menu-list">
+<li><button aria-expanded="false" aria-controls="dd-menu">Menu <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></button>
+<div class="panel panel--preview" id="dd-menu"><div><a href="#menu" data-img="0"><strong>Patrao fish thali</strong><small>Fish curry rice, fried fish, prawns and sol kadhi.</small></a><a href="#menu" data-img="1"><strong>Pork ribs and vindaloo</strong><small>Glazed ribs, tangy vindaloo and sannas.</small></a><a href="#menu" data-img="2"><strong>Weekend live music</strong><small>Classics, retro hits and Konkani favourites.</small></a><a href="#menu"><strong>Full menu</strong><small>Everything we cook, in one place.</small></a></div><div class="preview"><img class=on src="rasa-thali.jpg" alt="" loading="lazy"><img src="rasa-pork.jpg" alt="" loading="lazy"><img src="rasa-music.jpg" alt="" loading="lazy"></div></div></li>
+<li><a href="#music">Live music</a></li>
+<li><a href="#about">About</a></li>
+<li><button aria-expanded="false" aria-controls="dd-visit">Visit <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></button>
+<div class="panel panel--list" id="dd-visit"><a href="#visit"><strong>Hours</strong><small>Daily 12 PM – 3 AM</small></a><a href="https://maps.google.com/?cid=6604112489261833449" target="_blank" rel="noopener"><strong>Directions</strong><small>M Floor, Fortune Atrium Hotel</small></a><a href="tel:+971529892800"><strong>Call</strong><small>+971 52 989 2800</small></a></div></li>
+</ul>
+<a class="pill" href="https://wa.me/971529892800" target="_blank" rel="noopener">Book</a>
+<button class="burger" aria-expanded="false" aria-controls="menu-list">Menu</button>
+</nav>
+<div class="hero__copy"><h1><span class="line"><span style="--i:0">Goan food,</span></span><span class="line"><span style="--i:1">cold drinks,</span></span><span class="line"><span style="--i:2">live music.</span></span></h1></div>
+<div class="hero__foot fade-late"><div><p class="lede">Fish curry rice, pork specialties and a weekday patrao thali at the Fortune Atrium Hotel in Bur Dubai. Open until 3 AM.</p><a class="btn-arrow" href="https://wa.me/971529892800" target="_blank" rel="noopener"><svg class="ai ai--in" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg><span class="btn-arrow__label">Book a table</span><svg class="ai ai--out" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></a></div><span class="hint">Fortune Atrium Hotel · Bur Dubai</span></div>
+</header><main><section><div class="wrap"><p class="label">Goan favourites</p><p class="statement">On weekdays, the patrao thali. On weekends, the music starts and the room turns into a night in Goa.</p><div class="grid-3"><article class="dish"><img src="rasa-thali.jpg" alt="Patrao fish thali" loading="lazy"><h3>Patrao fish thali</h3><p>Fish curry rice, fried fish, prawns and sol kadhi.</p></article><article class="dish"><img src="rasa-pork.jpg" alt="Pork ribs and vindaloo" loading="lazy"><h3>Pork ribs and vindaloo</h3><p>Glazed ribs, tangy vindaloo and sannas.</p></article><article class="dish"><img src="rasa-music.jpg" alt="Weekend live music" loading="lazy"><h3>Weekend live music</h3><p>Classics, retro hits and Konkani favourites.</p></article></div></div></section><section class="band" id="music"><div class="wrap split"><div><p class="label">Weekends</p><h2>Live music, Goan style.</h2><p>Our resident musician plays everything from English classics to Konkani dance numbers. Weekend tables go quickly.</p><ol class="steps"><li><div><b>Book your table</b><span>Send your details on WhatsApp.</span></div></li><li><div><b>Eat Goan</b><span>Thali, seafood and pork specialties.</span></div></li><li><div><b>Sing along</b><span>Until late.</span></div></li></ol><form class="form" data-wa="971529892800" data-intro="Hello Rasa, I’d like to book a table." data-ok="Opening WhatsApp with your request…" data-err="Please fill in the highlighted field." novalidate><label class="">Name<input name="Name" type="text" required></label><label class="">Date<input name="Date" type="date" required></label><label class="">Guests<input name="Guests" type="number" value="4"></label><label class="">Occasion<select name="Occasion"><option>Night out</option><option>Birthday</option><option>Family dinner</option><option>Other</option></select></label><div class="full"><button type="submit" class="btn-arrow"><svg class="ai ai--in" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg><span class="btn-arrow__label">Send on WhatsApp</span><svg class="ai ai--out" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></button></div><p class="msg" role="status" aria-live="polite"></p></form></div><img src="rasa-music.jpg" alt="Rasa’s stage with guitar and string lights" loading="lazy"></div></section><section id="menu"><div class="wrap"><div class="menu-head"><h2>Menu</h2><a class="btn-arrow btn-ink" href="https://wa.me/971529892800" target="_blank" rel="noopener"><svg class="ai ai--in" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg><span class="btn-arrow__label">Book a table</span><svg class="ai ai--out" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></a></div><div class="mcols"><div class="mgroup"><h3>Goan classics</h3><div class="mitem"><div><h4>Goan patrao thali</h4><p>Fish curry rice, fish fry, prawn curry, sol kadhi.</p></div><em>Weekdays</em></div><div class="mitem"><div><h4>Goan fish curry</h4><p>Coconut, kokum and spice.</p></div></div><div class="mitem"><div><h4>Prawn rava fry</h4><p>Crisp semolina-coated prawns.</p></div></div></div><div class="mgroup"><h3>Pork and more</h3><div class="mitem"><div><h4>Pork ribs</h4><p>Glazed and tender.</p></div><em>Favourite</em></div><div class="mitem"><div><h4>Pork vindaloo</h4><p>Tangy and slow-cooked.</p></div></div><div class="mitem"><div><h4>Beef tongue</h4><p>A Goan family favourite.</p></div></div><h3>Sides and dessert</h3><div class="mitem"><div><h4>Sannas</h4><p>Soft steamed rice cakes.</p></div></div><div class="mitem"><div><h4>Cream caramel</h4><p></p></div></div></div></div><p class="note">Sample menu for this concept. The live site lists every dish and price from your current menu.</p></div></section><section id="about" style="padding-top:0"><div class="wrap split"><img src="rasa-thali.jpg" alt="Goan patrao thali" loading="lazy"><div><p class="label">About</p><h2>Feels like a night in Goa.</h2><p>Rasa brings Goa to the mezzanine of the Fortune Atrium Hotel: colourful coastal decor, warm service and the dishes Goans miss most.</p><p>By day it’s a relaxed family restaurant. On weekends, the music takes over.</p></div></div></section><section style="padding-top:0"><div class="wrap"><p class="label">4.7 on Google, from more than 630 reviews</p><div class="quotes"><blockquote>“The restaurant is well decorated as if you were back in Goa.”<cite>Google review</cite></blockquote><blockquote>“Their Goan Patrao Thali, served on weekdays, is simply amazing!”<cite>Google review</cite></blockquote><blockquote>“a relaxed, welcoming family restaurant vibe”<cite>Google review</cite></blockquote></div></div></section><section id="visit" style="padding-top:0"><div class="wrap"><h2 style="font-size:clamp(2rem,3vw + .6rem,3.2rem)">Visit</h2><div class="visit">
+<div><h3>Address</h3><p>M Floor, Fortune Atrium Hotel<br>Khalid Bin Al Waleed Rd, Bur Dubai<br><a href="https://maps.google.com/?cid=6604112489261833449" target="_blank" rel="noopener">Get directions</a></p></div>
+<div><h3>Hours</h3><p>Daily 12 PM – 3 AM</p></div>
+<div><h3>Contact</h3><p><a href="tel:+971529892800">+971 52 989 2800</a><br><a href='https://wa.me/971529892800' target='_blank' rel='noopener'>WhatsApp</a></p></div>
+</div></div></section></main><footer><div class="wrap"><span>Rasa Coastal Vibes · Dubai</span><span>Website by <a href="https://shahabmuhammad.github.io/my-profile/" target="_blank" rel="noopener">Muhammad Shahab</a> · Sample photography</span></div></footer><div class="mobile-cta"><a class="btn-arrow" href="https://wa.me/971529892800" target="_blank" rel="noopener"><svg class="ai ai--in" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg><span class="btn-arrow__label">Book a table</span><svg class="ai ai--out" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" fill="none" stroke-width="1.4"/></svg></a></div><script>
+document.querySelectorAll('.menu>li').forEach(li=>{
+ const b=li.querySelector('button'),p=li.querySelector('.panel');if(!b||!p)return;let t;
+ const desk=()=>matchMedia('(min-width:861px)').matches;
+ const open=()=>{clearTimeout(t);closeAll(li);p.classList.add('open');b.setAttribute('aria-expanded','true')};
+ const close=()=>{p.classList.remove('open');b.setAttribute('aria-expanded','false')};
+ li.addEventListener('mouseenter',()=>{if(desk())open()});
+ li.addEventListener('mouseleave',()=>{if(desk())t=setTimeout(close,120)});
+ b.addEventListener('click',()=>p.classList.contains('open')?close():open());
+ li.addEventListener('focusout',e=>{if(desk()&&!li.contains(e.relatedTarget))close()});
+ li.addEventListener('keydown',e=>{if(e.key==='Escape'){close();b.focus()}});
+ const imgs=p.querySelectorAll('.preview img');
+ p.querySelectorAll('[data-img]').forEach(a=>{const s=()=>imgs.forEach((im,i)=>im.classList.toggle('on',i==a.dataset.img));a.addEventListener('mouseenter',s);a.addEventListener('focus',s)});
+});
+function closeAll(x){document.querySelectorAll('.menu>li').forEach(li=>{if(li===x)return;li.querySelector('.panel')?.classList.remove('open');li.querySelector('button')?.setAttribute('aria-expanded','false')})}
+const bg=document.querySelector('.burger'),mn=document.querySelector('.menu');
+bg&&bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'Close':'Menu'});
+mn&&mn.querySelectorAll('.panel a,.menu>li>a').forEach(a=>a.addEventListener('click',()=>{mn.classList.remove('open');if(bg){bg.setAttribute('aria-expanded','false');bg.textContent='Menu'}closeAll(null)}));
+document.querySelectorAll('form[data-wa]').forEach(f=>f.addEventListener('submit',e=>{
+ e.preventDefault();const m=f.querySelector('.msg');const d=new FormData(f);
+ for(const el of f.querySelectorAll('[required]')){if(!el.value.trim()){m.textContent=f.dataset.err;el.focus();return}}
+ let txt=f.dataset.intro+'\n';for(const [k,v] of d.entries()){if(v)txt+=k+': '+v+'\n'}
+ window.open('https://wa.me/'+f.dataset.wa+'?text='+encodeURIComponent(txt),'_blank','noopener');
+ m.textContent=f.dataset.ok;
+}));
+</script></body></html>
